@@ -2,7 +2,7 @@
 
 The **Participants** page of the project lists every participant of the project, with its roles and its offers. From this page, you remind participants to sign the contract and you propose the exit of their offers.
 
-<p><img src="../../images/exit-participants.png" alt="The Participants page" width="85%"></p>
+<p><img src="../../images/project-participants.png" alt="The Participants page" width="85%"></p>
 
 ## Your card
 
