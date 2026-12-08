@@ -56,7 +56,7 @@ A contract is generated for every project. All the participants, including you a
 
 ## Participants
 
-The "Participants" page lists every participant of the project, with its roles and its contributions. Your own card is marked "You": its "Your contributions" block lists your offers, each with a **Modify** button (see [Contributions](./contributions.md)). The card of another participant lists its offers, with the number of service chains that use each one. Click the **Read more** button to open the page of the organisation in the catalogue, or **Propose exit** to propose the exit of one of its offers (see [Exit requests](./exit-requests.md)). When offers have left the project, the page tells you how many. The **Resend notification to sign** button sends the participant a new notification to sign the contract. It is displayed only while the participant has at least one offer in the project and has not signed yet.
+The "Participants" page lists the participants of the project. From it, you remind participants to sign the contract and you propose the exit of their offers. See [Participants](./participants.md).
 
 ## Matching offers
 

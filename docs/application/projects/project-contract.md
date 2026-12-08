@@ -17,4 +17,4 @@ Once all the participants have validated the contract, it is signed and active.
 !!! warning "Published projects only"
     The contract can only be signed once the project is published. If the orchestrator unpublishes a project that already has participants, they cannot sign until it is published again.
 
-You can also open the contract from "My Contracts": see [Sign a contract](../my-contracts/signing-a-contract.md). To remind a participant to sign, use the **Resend notification to sign** button of the "Participants" page (see [Participants](./project-settings.md#participants)).
+You can also open the contract from "My Contracts": see [Sign a contract](../my-contracts/signing-a-contract.md). To remind a participant to sign, use the **Resend notification to sign** button of the "Participants" page (see [Participants](./participants.md)).
