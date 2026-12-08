@@ -59,14 +59,16 @@ nav:
       - Projects: application/discovery/projects.md
       - Infrastructure Offers: application/discovery/infrastructure.md
     - Offers:
-      - Create an offer: application/registering-resources/creating-an-offer.md
-      - Manage an offer: application/registering-resources/offer-settings.md
-      - Offer template: application/registering-resources/offer-template.md
       - My Offers: application/registering-resources/overview.md
-      - Data Resource: application/registering-resources/data-resources.md
-      - Service Resource: application/registering-resources/service-resources.md
-      - Infrastructure Offers: application/registering-resources/infrastructure-offers.md
-      - Tips and Tricks: application/registering-resources/tips-and-tricks.md
+      - Create an offer:
+        - Creation steps: application/registering-resources/creating-an-offer.md
+        - Offer template: application/registering-resources/offer-template.md
+        - Infrastructure Offers: application/registering-resources/infrastructure-offers.md
+        - Tips and Tricks: application/registering-resources/tips-and-tricks.md
+      - Manage an offer:
+        - Offer page: application/registering-resources/offer-settings.md
+        - Data Resource: application/registering-resources/data-resources.md
+        - Service Resource: application/registering-resources/service-resources.md
     - Projects:
       - My Projects: application/projects/overview.md
       - Create a project:
