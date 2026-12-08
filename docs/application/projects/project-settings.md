@@ -52,9 +52,7 @@ You can invite offers before the contract is signed. If you unpublish a project 
 
 ## Project Contract
 
-Upon creating a project, whether it is in a draft or published state, a contract for the project is generated in an unsigned state. The Contract page displays the terms of the project, its participants and their contributions.
-
-To invite participants and ensure data exchanges are authorized, all participants, including you as the orchestrator, should validate this contract with the **Validate** button on this page. The contract can only be signed once the project is published. See [Contracts](../my-contracts/signing-a-contract.md).
+A contract is generated for every project. All the participants, including you as the orchestrator, must validate it before data can be exchanged. See [Project contract](./project-contract.md).
 
 ## Participants
 

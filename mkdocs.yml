@@ -74,6 +74,7 @@ nav:
         - Project template: application/projects/project-template.md
       - Manage a project:
         - Project page: application/projects/project-settings.md
+        - Project contract: application/projects/project-contract.md
         - Contributions: application/projects/contributions.md
         - Personal data: application/projects/personal-data.md
         - Service Chains: application/projects/service-chains.md
