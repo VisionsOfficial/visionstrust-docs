@@ -69,10 +69,10 @@ nav:
         - Offer content: application/registering-resources/offer-content.md
         - Pricing and policies: application/registering-resources/pricing-and-policies.md
         - Terms and conditions: application/registering-resources/terms-and-conditions.md
+      - Infrastructure Offers: application/registering-resources/infrastructure-offers.md
       - Resources:
         - Data: application/registering-resources/data-resources.md
         - Service: application/registering-resources/service-resources.md
-      - Infrastructure Offers: application/registering-resources/infrastructure-offers.md
     - Projects:
       - My Projects: application/projects/overview.md
       - Create a project:
