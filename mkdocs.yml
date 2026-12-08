@@ -77,9 +77,9 @@ nav:
         - Project contract: application/projects/project-contract.md
         - Participants: application/projects/participants.md
         - Contributions: application/projects/contributions.md
-        - Personal data: application/projects/personal-data.md
         - Service Chains: application/projects/service-chains.md
         - Exit requests: application/projects/exit-requests.md
+        - Personal data: application/projects/personal-data.md
     - Basket:
       - Add an offer to the basket: application/basket/overview.md
       - Basket steps: application/basket/basket-steps.md
