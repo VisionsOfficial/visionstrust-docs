@@ -68,13 +68,16 @@ nav:
       - Infrastructure Offers: application/registering-resources/infrastructure-offers.md
       - Tips and Tricks: application/registering-resources/tips-and-tricks.md
     - Projects:
-      - Create a project: application/projects/creating-a-project.md
-      - Manage a project: application/projects/project-settings.md
-      - Project template: application/projects/project-template.md
       - My Projects: application/projects/overview.md
-      - Contributions: application/projects/contributions.md
-      - Service Chains: application/projects/service-chains.md
-      - Exit requests: application/projects/exit-requests.md
+      - Create a project:
+        - Creation steps: application/projects/creating-a-project.md
+        - Project template: application/projects/project-template.md
+      - Manage a project:
+        - Project page: application/projects/project-settings.md
+        - Contributions: application/projects/contributions.md
+        - Personal data: application/projects/personal-data.md
+        - Service Chains: application/projects/service-chains.md
+        - Exit requests: application/projects/exit-requests.md
     - Basket:
       - Add an offer to the basket: application/basket/overview.md
       - Basket steps: application/basket/basket-steps.md
