@@ -63,12 +63,15 @@ nav:
       - Create an offer:
         - Creation steps: application/registering-resources/creating-an-offer.md
         - Offer template: application/registering-resources/offer-template.md
-        - Infrastructure Offers: application/registering-resources/infrastructure-offers.md
         - Tips and Tricks: application/registering-resources/tips-and-tricks.md
       - Manage an offer:
         - Offer page: application/registering-resources/offer-settings.md
+        - Offer content: application/registering-resources/offer-content.md
         - Data Resource: application/registering-resources/data-resources.md
         - Service Resource: application/registering-resources/service-resources.md
+        - Pricing and policies: application/registering-resources/pricing-and-policies.md
+        - Terms and conditions: application/registering-resources/terms-and-conditions.md
+      - Infrastructure Offers: application/registering-resources/infrastructure-offers.md
     - Projects:
       - My Projects: application/projects/overview.md
       - Create a project:

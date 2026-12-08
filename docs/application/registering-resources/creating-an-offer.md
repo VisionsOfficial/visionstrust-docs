@@ -52,4 +52,4 @@ Click the **Continue** button to create the offer. In all cases, the offer is cr
 
 ## Fine-tuning the settings of the offer
 
-Now that your offer is created, you can complete it on its own page: add resources, define your pricing packages, and set the service levels, the commitments & penalties and the termination conditions. All of this is described in the [Manage an offer](./offer-settings.md). Once the mandatory information is complete, you can publish your offer: see [Publishing the offer](./offer-settings.md#publishing-the-offer).
+Now that your offer is created, you can complete it on its own page: add resources, define your pricing packages, and set the service levels, the commitments & penalties and the termination conditions. All of this is described in [Offer content](./offer-content.md), [Pricing and policies](./pricing-and-policies.md) and [Terms and conditions](./terms-and-conditions.md). Once the mandatory information is complete, you can publish your offer: see [Publishing the offer](./offer-settings.md#publishing-the-offer).
