@@ -18,9 +18,9 @@ There are 2 ways to start creating a resource, either from the "My Offers" page 
 
 In our example, we will be showing the flow when you come from an offering creation and want to create a resource on the fly.
 
-### Defining the base information
+### General Information
 
-The first step is to define the base information for your resource. The following is a recap of what should be defined.
+The **General Information** tab defines the base information of your resource. The following is a recap of what should be defined.
 
 <p><img src="../../images/create_service_resource.png" alt="Data resource creation" width="85%"></p>
 
@@ -31,7 +31,7 @@ The first step is to define the base information for your resource. The followin
 | Resource description | yes | A description for your resource which helps users of your offer in which this resource is present to understand the contents of your resource |
 |Location | yes | Where the service is located geographically |
 
-### Personal Data Information
+### Personal Data
 
 If your service processes personal data, you must fill in the **Personal Data** tab before you can save the resource. The tab has the following sections:
 
@@ -42,7 +42,7 @@ If your service processes personal data, you must fill in the **Personal Data** 
 5. **Commitments and delays**: the **Subsequent sub-processing notice period**, the **Data subject rights assistance delay** and the **Audit notice period** (in days), the **Security breach assistance delay** (**Within a reasonable delay** or **72 hours**), and the reuse authorisation checkbox.
 6. **Security**: the **Security certification standard**, if your organisation has one.
 
-### Tech Information
+### Configuration
 
 The last section of your resource configuration concerns technical configurations for linkage with the [Dataspace Connectors](https://github.com/Prometheus-X-association/dataspace-connector) and for accessing the resources during data exchanges.
 

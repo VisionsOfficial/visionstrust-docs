@@ -18,9 +18,9 @@ There are 3 ways to start creating a resource: from the "My Resources" page in t
 
 In our example, we will be showing the flow when you come from an offering creation and want to create a resource on the fly.
 
-### Defining the base information
+### General Information
 
-The first step is to define the base information for your resource. The following is a recap of what should be defined.
+The **General Information** tab defines the base information of your resource. The following is a recap of what should be defined.
 
 <p><img src="../../images/create_data_resource.png" alt="Data resource creation" width="85%"></p>
 
@@ -32,13 +32,13 @@ The first step is to define the base information for your resource. The followin
 | Data location | yes | Where the data is located geographically |
 | Anonymised extract | yes | A JSON anonymized extract of your data for users to understand the structure of the data they will be receiving |
 
-### Personal Data Information
+### Personal Data
 
 <p><img src="../../images/data_resource_personal_data.png" alt="Personal data of a data resource" width="85%"></p>
 
 If your data concerns personal data, the Personal Data tab will prompt you to mark this resource as Personal Data and you will optionnally be able to provide a list of descriptions in multiple languages defining your resource to potential end-users that will be giving their consent to share this specific data later down the line.
 
-### Tech Information
+### Configuration
 
 <p><img src="../../images/data_resource_configuration.png" alt="Configuration of a data resource" width="85%"></p>
 
