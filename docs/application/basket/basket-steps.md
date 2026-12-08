@@ -48,6 +48,8 @@ Define the terms you want to propose to the providers. This step is described in
 
 ## Step 4: Confirm & send
 
+<p><img src="../../images/basket-confirm.png" alt="The Confirm and send step" width="85%"></p>
+
 Check all your decisions before sending them to the providers.
 
 1. Check each offer. Click the **View full terms** button to see all its terms, or the **Edit** button to change your choices: "Edit project" takes you back to step 2 and "Edit terms" takes you back to step 3.
