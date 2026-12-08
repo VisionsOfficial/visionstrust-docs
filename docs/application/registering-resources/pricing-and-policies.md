@@ -1,6 +1,5 @@
 # Pricing and policies
 
-
 The pricing of an offer is managed through packages. You can define from one to three packages, which let orchestrators choose the formula that suits them. Each package can have its own price, its own resources and its own usage policies.
 
 Click the **Add a package** button to add a package. The packages are shown to the orchestrators in the order you set.

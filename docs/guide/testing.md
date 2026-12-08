@@ -108,7 +108,7 @@ The interface proposes a "Download" button allowing you to export all logs as a 
 
 When an offer is not properly configured, it can't be selected for a test exchange. You can configure it correctly by clicking in the “Configure” button in the error message
 
-This will redirect you to the offer settings page. From here, click on the Edit button in the resource to open the resource edition modal and access the configuration. See [The secrion on resources for an overview on configuration](../application/registering-resources/data-resources.md).
+This will redirect you to the offer settings page. From here, click on the Edit button in the resource to open the resource edition modal and access the configuration. See [The section on resources for an overview on configuration](../application/registering-resources/data-resources.md).
 
 Below is a table of offers available for testing based on the Test Scenario.
 

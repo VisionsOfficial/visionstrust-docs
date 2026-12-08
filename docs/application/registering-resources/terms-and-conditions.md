@@ -2,7 +2,6 @@
 
 The terms and conditions of an offer have three sections: service levels, commitments & penalties, and termination. Each section has an **Adopt dataspace template** button, which fills it from the Dataspace template or from your offer template (see [Offer template](./offer-template.md)).
 
-
 ## Service levels (SLA)
 
 The service levels are what you guarantee as a provider: how often your offer is available, how fast it responds, how often the data is updated and how to reach your support. Hover over the "i" icon next to a field to read its explanation.
