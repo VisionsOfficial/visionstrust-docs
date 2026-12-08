@@ -67,10 +67,11 @@ nav:
       - Manage an offer:
         - Offer page: application/registering-resources/offer-settings.md
         - Offer content: application/registering-resources/offer-content.md
-        - Data Resource: application/registering-resources/data-resources.md
-        - Service Resource: application/registering-resources/service-resources.md
         - Pricing and policies: application/registering-resources/pricing-and-policies.md
         - Terms and conditions: application/registering-resources/terms-and-conditions.md
+      - Resources:
+        - Data: application/registering-resources/data-resources.md
+        - Service: application/registering-resources/service-resources.md
       - Infrastructure Offers: application/registering-resources/infrastructure-offers.md
     - Projects:
       - My Projects: application/projects/overview.md
