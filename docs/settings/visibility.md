@@ -1,6 +1,6 @@
-# Visibility and Access Control
+# Visibility
 
-{{ app_name }} allows you to control who has visibility on your organisation details as well as the offers and projects you publish. In your settings, you can define your visibility as either **public**, which is the default setting allowing anyone on the catalogue find you and interact with you, or **private** which hides you and all your offers to all other participants in the catalogue except those which you decide to give access to.
+{{ app_name }} lets you control who can see your organisation, as well as the offers, resources and projects you publish. Your visibility is either **public**, the default setting, which lets anyone find you in the catalogue and interact with you, or **private**, which hides you and all your assets from the other participants, except the organisations you give access to.
 
 !!! info
 
@@ -8,37 +8,35 @@
 
 ## Setting your visibility
 
-In the `visibility` tab of your [settings page](https://{{ app_name }}.com/dashboard/profile/settings), you will find the visibility dropdown menu.
+<p><img src="../images/visibility-public.png" alt="The Visibility page" width="85%"></p>
 
-By default this setting will be public when you create your account and allow anyone to find you in the catalogue.
+1. Open your settings, then **Visibility**.
+2. In "Your organisation visibility", select **Public** or **Private**.
+3. Click **Save visibility**.
 
-![Public Visibility](../images/visibility-public.png)
-
-If you change it to private, you will be warned that all of your assets registered on the catalogue (offers, resources and projects) will become hidden from other participants in the catalogue, which will prevent them from interacting with you.
-
-![Private Visibility](../images/visibility-private.png)
-
-!!! info
-
-    After setting your visibility to private, you will be able to view the organisations that you have given the access to, and will be able to manage these accesses, although constrained to certain rules explained in [the dedicated section](#revoke-conditions).
+Your visibility is public by default when you create your account. If you choose private, your organisation, offers, resources and projects are hidden from the other participants in the catalogue, which prevents them from interacting with you.
 
 ## Giving access to specific organisations
 
-If you decide to set yourself as **private**, you still have the possibility to invite other organisations to have access to your information.
+<p><img src="../images/visibility-private.png" alt="The Visibility page in private mode" width="85%"></p>
 
-This action is done through an invitation link that you can share **externally** directly to organisation maintainers that you know for them to redeem in order to get access to your information.
+When your visibility is private, you can still give some organisations access to your information, with the visibility sharing URL:
 
-Still in the visibility tab of your settings, you will find an invitation link that you can easily copy and send to anyone. Once this link is consumed by another organisation, they will be able to view your organisation as well as your offers, projects and resources you published to the catalogue.
+1. In "Visibility sharing URL", click **Copy link**.
+2. Send the link to the organisations you choose.
 
-When a link is redeemed by another organisation, you will receive an in-app notification for it.
+Once an organisation opens the link, it can see your profile, offers, projects and resources, and you receive a notification.
 
-### Regenerating the Invitation Link
+### Revoking an access
 
-The Invitation Link can be regenerated at any time, invalidating all previous links generated. This can be useful if the link is not used properly and more organisations than you were expecting are redeeming the link.
+<p><img src="../images/visibility-revoke.png" alt="Revoking the access of an organisation" width="85%"></p>
 
-!!! info
+The organisations that have access are listed in "The participants who can see your organisation". To remove the access of an organisation:
 
-    In any case, you can always manage and revoke access to organisations at any time from this same page, if the [conditions are met](#revoke-conditions).
+1. Click **Revoke** next to the organisation.
+2. In the "Needs attention" window, click **Confirm**.
+
+The organisation no longer has access to your profile, offers, projects and resources. If the [revoke conditions](#revoke-conditions) are not met, the access is not removed and a message explains why: "The participant cannot be revoked, as he is included in a project with you." or "The participant cannot be revoked, as he is included in a negotiation with you."
 
 ## Granting access to project invitations
 
