@@ -1,4 +1,4 @@
-# Data Resources
+# Data resources
 
 !!! tip Glossary
 

@@ -1,4 +1,4 @@
-# Create an offer
+# Offer creation steps
 <!-- TODO: to redo after the new videos are recorded (the interface has changed)
 <!-- <iframe src="https://drive.google.com/file/d/15AzzOkpF6tv3dsuMH9zNDt8VYyXgDFkn/preview" width="640" height="380" allow="autoplay"></iframe>  to be replaced when new video is available -->
 -->
@@ -17,7 +17,7 @@ Choose the type of your offer: a data offer if you expose a dataset, or a servic
 
 <p><img src="../../images/create_offer_step_1.png" alt="Creating an offer, step 1" width="85%"></p>
 
-The mandatory fields are the type, the name, the caption, the description, the category and the country or region. The picture is optional. Each field is described in the [Manage an offer](./offer-settings.md#offer-information).
+The mandatory fields are the type, the name, the caption, the description, the category and the country or region. The picture is optional. Each field is described in the [Offer page](./offer-settings.md#offer-information).
 
 Click the **Continue** button to go to the second step once the mandatory fields are filled in. To finish later, click the **Create as draft** button, in either step: the offer name and its caption are enough to save a draft.
 

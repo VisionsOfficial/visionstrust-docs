@@ -1,4 +1,4 @@
-# Service Resources
+# Service resources
 
 !!! tip "Glossary"
 

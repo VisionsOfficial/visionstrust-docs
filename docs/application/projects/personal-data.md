@@ -16,7 +16,7 @@ The data offer moves to the **Paired** tab.
 
 ## Which service offers are listed
 
-Only the service offers of the project that declare personal data processing are listed: their **Personal Data** tab is filled in (see [Service Resources](../registering-resources/service-resources.md#personal-data)). If none does, the page shows "No service offering of the project declares processing personal data."
+Only the service offers of the project that declare personal data processing are listed: their **Personal Data** tab is filled in (see [Service resources](../registering-resources/service-resources.md#personal-data)). If none does, the page shows "No service offering of the project declares processing personal data."
 
 ## Change a pairing
 

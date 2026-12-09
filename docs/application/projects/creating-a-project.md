@@ -1,4 +1,4 @@
-# Create a project
+# Project creation steps
 
 If you have a project in mind to connect data sources to services for defined purposes, projects are the way to go.
 

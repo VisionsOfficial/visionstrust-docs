@@ -15,7 +15,7 @@ To learn more, see how to create [data](./data-resources.md) resources or [servi
 
 An offer is composed of:
 
-- **General information**: name, caption, description, category... See [Manage an offer](./offer-settings.md#offer-information).
+- **General information**: name, caption, description, category... See [Offer page](./offer-settings.md#offer-information).
 - **Resources**: the data and/or services the offer comprises. See [Offer content](./offer-content.md).
 - **Packages**: the pricing and the usage policies of your offer are grouped in packages. When you create an offer, they are used to create a first package, which includes the resource of the offer. You can add other packages later. See [Pricing and policies](./pricing-and-policies.md).
 - **Service levels, commitments & penalties, and termination**: what you guarantee, and what happens if you do not. See [Terms and conditions](./terms-and-conditions.md).
@@ -35,7 +35,7 @@ Click "My Offers" in the sidebar navigation menu. Its submenu has these entries:
 - "Home": a summary of your offers
 - "All", "Data", "Services" and "Infrastructure": your offers, by type
 - "Archived": your archived offers, see [Copy, archive and restore an offer](./offer-settings.md#copy-archive-and-restore-an-offer)
-- "My Resources": your data and service resources, see [Data Resources](./data-resources.md)
+- "My Resources": your data and service resources, see [Data resources](./data-resources.md)
 - "Offer template": your offer template, see [Offer template](./offer-template.md)
 
 ### Home of "My Offers"
