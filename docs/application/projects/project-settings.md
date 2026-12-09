@@ -36,7 +36,7 @@ A draft project:
 
 - Is not available to the catalogue
 - Is not recommended to other participants
-<!-- - Cannot invite offers or participants to join it (to check) -->
+- Cannot invite offers or participants to join it
 
 A published project:
 
