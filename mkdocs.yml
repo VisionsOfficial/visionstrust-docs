@@ -116,6 +116,6 @@ nav:
     - Connector & Endpoints: settings/connector-endpoints.md
     - Visibility: settings/visibility.md
     - Configuration: settings/configuration.md
-    - Confidentiality: settings/confidentiality.md
+    # - Confidentiality: settings/confidentiality.md (hidden until confidentiality is enabled in production)
     - PDCaaS: settings/pdcaas.md
   - Tutorial Videos: tutorial-videos.md
