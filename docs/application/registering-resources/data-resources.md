@@ -36,7 +36,9 @@ The **General Information** tab defines the base information of your resource. T
 
 <p><img src="../../images/data_resource_personal_data.png" alt="Personal data of a data resource" width="85%"></p>
 
-If your data concerns personal data, the Personal Data tab will prompt you to mark this resource as Personal Data and you will optionnally be able to provide a list of descriptions in multiple languages defining your resource to potential end-users that will be giving their consent to share this specific data later down the line.
+If your data includes personal data, tick **This dataset includes personal data** in the **Personal Data** tab. Then describe the data for the people it concerns: click **Add text**, select the language and write the description. You can add a description in several languages. These descriptions are meant to inform the people whose data is shared and to ask for their consent.
+
+In a project, a data offer that includes personal data must be paired with a service offer that processes personal data: see [Personal data](../projects/personal-data.md).
 
 ### Configuration
 

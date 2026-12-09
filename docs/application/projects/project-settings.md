@@ -2,7 +2,7 @@
 
 After successfully creating a project, it can be managed and configured in more detail than just the initial required elements. To open it, go to "My projects" and click your project.
 
-<p><img src="../../images/project_settings.png" alt="Project Settings" width="85%"></p>
+<p><img src="../../images/project_settings.png" alt="The project page" width="85%"></p>
 
 At the top of the project page, you find the status of the project (Draft or Published) and its completion percentage. The buttons next to it let you:
 
@@ -21,7 +21,7 @@ The **Overview** of the project gives a recap of every setting and shows what is
 The other settings are optional and can be completed at any time:
 
 - Defining Tech requirements: Tech components that your project will use for regulating data exchanges in the project. Some are mandatory and will be set for you by default.
-- Contributions: Contributions that you can add to the project, as in data or services that you would like to the contribute to the project for them to be used by the other participants in the project. See [Contributions](./contributions.md).
+- Contributions: the offers you add to the project yourself, so that they can be used by the other participants. See [Contributions](./contributions.md).
 - Resources you need: the categories of data and services your project looks for, which puts your project in the right filters of the catalogue, improves the recommendations in "Matching offers", and makes your project recommended to the participants whose offers match what you look for.
 - Personal data: the pairing of the data offers that process personal data with service offers. This page appears only when the project contains such an offer. See [Personal data](./personal-data.md).
 
