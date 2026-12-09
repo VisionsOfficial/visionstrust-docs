@@ -31,6 +31,7 @@ The **General Information** tab defines the base information of your resource. T
 | Resource description | yes | A description for your resource which helps users of your offer in which this resource is present to understand the contents of your resource |
 | Data location | yes | Where the data is located geographically |
 | Anonymised extract | yes | A JSON anonymized extract of your data for users to understand the structure of the data they will be receiving |
+| Confidentiality level | no | The confidentiality level of your resource, from C0 to C4. It defines the data exchange flows allowed for this resource (see [Confidentiality](../../settings/confidentiality.md)) |
 
 ### Personal Data
 

@@ -30,6 +30,7 @@ The **General Information** tab defines the base information of your resource. T
 | Resource type | yes | A category for your resource which helps in categorization purposes |
 | Resource description | yes | A description for your resource which helps users of your offer in which this resource is present to understand the contents of your resource |
 |Location | yes | Where the service is located geographically |
+| Confidentiality level | no | The confidentiality level of your resource, from C0 to C4. It defines the data exchange flows allowed for this resource (see [Confidentiality](../../settings/confidentiality.md)) |
 
 ### Personal Data
 
