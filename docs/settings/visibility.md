@@ -38,11 +38,15 @@ The organisations that have access are listed in "The participants who can see y
 
 The organisation no longer has access to your profile, offers, projects and resources. If the [revoke conditions](#revoke-conditions) are not met, the access is not removed and a message explains why: "The participant cannot be revoked, as he is included in a project with you." or "The participant cannot be revoked, as he is included in a negotiation with you."
 
+### Regenerating the link
+
+Click **Regenerate** to create a new visibility sharing URL. The previous links no longer work. This is useful if the link was shared with more organisations than you expected.
+
 ## Granting access to project invitations
 
 _This feature is only available to project orchestrators_
 
-Another easier way to grant visibility access to other participants is through [invitations to projects](../application/negotiation/invitations.md). When you invite a participant to a project you lead, it acts as if you had sent an [invitation link](#giving-access-to-specific-organisations) and the other participant had redeemed it automatically.
+Another easier way to grant visibility access to other participants is through [invitations to projects](../application/negotiation/invitations.md). When you invite a participant to a project you lead, it acts as if you had sent your [visibility sharing URL](#giving-access-to-specific-organisations) and the other participant had redeemed it automatically.
 
 This enables more fluid UX flows in which you do not need to invite a participant through an invitation link prior to inviting him to your project.
 
