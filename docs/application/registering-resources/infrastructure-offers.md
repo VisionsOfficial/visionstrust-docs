@@ -32,7 +32,6 @@ The first step is to select the category of Building Blocks to which your infras
 
 ![](../../images/infra-creation-1.png)
 
-
 > Please note that if your service is aimed to be used inside a service chain, it **needs** to be a Data Transformation categorized service.
 
 In the second step, you enter the general information of your offer, just like with any other offer: its title, its caption (69 characters maximum), its detailed description (50 000 characters maximum), its category and a picture. A preview of your offer in the catalogue is displayed while you type. Click the **Finish** button to create the offer.

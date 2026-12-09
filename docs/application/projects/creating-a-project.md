@@ -16,7 +16,6 @@ On the My Projects page, there is a "Create a new project" button at the top rig
 
 <p><img src="../../images/projects.png" alt="My Projects Page" width="85%"></p>
 
-
 ## Step 1: General Information Registration
 
 <p><img src="../../images/creating-a-project-step1.png" alt="Creating a project, step 1" width="85%"></p>
