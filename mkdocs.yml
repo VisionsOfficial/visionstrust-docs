@@ -111,7 +111,7 @@ nav:
     - Exchange Triggers: guide/exchange-triggers.md
   - Settings:
     - Settings Access: settings/settings-access.md
-    - Admin Management: settings/admin-access.md
+    - Users and permissions: settings/admin-access.md
     - API Keys: settings/api-keys.md
     - Connector & Endpoints: settings/connector-endpoints.md
     - Visibility: settings/visibility.md
