@@ -64,22 +64,33 @@ nav:
       - Projects: application/discovery/projects.md
       - Infrastructure Offers: application/discovery/infrastructure.md
     - Offers:
-      - Create an offer: application/registering-resources/creating-an-offer.md
-      - Manage an offer: application/registering-resources/offer-settings.md
-      - Offer template: application/registering-resources/offer-template.md
       - My Offers: application/registering-resources/overview.md
-      - Data Resource: application/registering-resources/data-resources.md
-      - Service Resource: application/registering-resources/service-resources.md
+      - Create an offer:
+        - Creation steps: application/registering-resources/creating-an-offer.md
+        - Offer template: application/registering-resources/offer-template.md
+        - Tips and Tricks: application/registering-resources/tips-and-tricks.md
+      - Manage an offer:
+        - Offer page: application/registering-resources/offer-settings.md
+        - Offer content: application/registering-resources/offer-content.md
+        - Pricing and policies: application/registering-resources/pricing-and-policies.md
+        - Terms and conditions: application/registering-resources/terms-and-conditions.md
       - Infrastructure Offers: application/registering-resources/infrastructure-offers.md
-      - Tips and Tricks: application/registering-resources/tips-and-tricks.md
+      - Resources:
+        - Data: application/registering-resources/data-resources.md
+        - Service: application/registering-resources/service-resources.md
     - Projects:
-      - Create a project: application/projects/creating-a-project.md
-      - Manage a project: application/projects/project-settings.md
-      - Project template: application/projects/project-template.md
       - My Projects: application/projects/overview.md
-      - Contributions: application/projects/contributions.md
-      - Service Chains: application/projects/service-chains.md
-      - Exit requests: application/projects/exit-requests.md
+      - Create a project:
+        - Creation steps: application/projects/creating-a-project.md
+        - Project template: application/projects/project-template.md
+      - Manage a project:
+        - Project page: application/projects/project-settings.md
+        - Project contract: application/projects/project-contract.md
+        - Participants: application/projects/participants.md
+        - Contributions: application/projects/contributions.md
+        - Service Chains: application/projects/service-chains.md
+        - Exit requests: application/projects/exit-requests.md
+        - Personal data: application/projects/personal-data.md
     - Basket:
       - Add an offer to the basket: application/basket/overview.md
       - Basket steps: application/basket/basket-steps.md
@@ -105,10 +116,11 @@ nav:
     - Exchange Triggers: guide/exchange-triggers.md
   - Settings:
     - Settings Access: settings/settings-access.md
-    - Admin Management: settings/admin-access.md
+    - Users and permissions: settings/admin-access.md
     - API Keys: settings/api-keys.md
     - Connector & Endpoints: settings/connector-endpoints.md
     - Visibility: settings/visibility.md
     - Configuration: settings/configuration.md
+    # - Confidentiality: settings/confidentiality.md (hidden until confidentiality is enabled in production)
     - PDCaaS: settings/pdcaas.md
   - Tutorial Videos: tutorial-videos.md

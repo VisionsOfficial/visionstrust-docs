@@ -35,5 +35,5 @@ If you are a Project Leader
 ### Optional: Consent for Personal Data
 
 12. [Register to the Consent Service](../guide/setting-up-for-consent.md#registering-to-the-consent-service)
-13. [Tag your resources as Personal Data](../guide/setting-up-for-consent.md#)
+13. [Tag your resources as Personal Data](../application/registering-resources/data-resources.md#personal-data)
 14. [Register users to the Consent Service](../guide/setting-up-for-consent.md#registering-users-to-the-consent-service)

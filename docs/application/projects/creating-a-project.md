@@ -1,4 +1,4 @@
-# Create a project
+# Project creation steps
 
 If you have a project in mind to connect data sources to services for defined purposes, projects are the way to go.
 
@@ -15,7 +15,6 @@ There are multiple ways to start creating a project, the easiest of which being 
 On the My Projects page, there is a "Create a new project" button at the top right of the page to start creating your project. This will open the creation page, which guides you through 2 steps to register the essential information for your project. The guide on the left explains each step and shows a preview of your project as it appears in the catalogue.
 
 <p><img src="../../images/projects.png" alt="My Projects Page" width="85%"></p>
-
 
 ## Step 1: General Information Registration
 

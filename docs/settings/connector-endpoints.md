@@ -37,7 +37,7 @@ The message "Supported data exchange flows updated successfully" confirms your c
 
 <p><img src="../images/offer-supported-protocols.png" alt="The Supported protocols icon on an offer" width="47%"></p>
 
-The flows you select are the ones that your connector supports. On the page of an offer in the catalogue, the plug icon "Supported protocols" tells you if the offer is supported or not. It depends on the protocol type chosen in the configuration of the resource of the offer: see [Data Resources](../application/registering-resources/data-resources.md).
+The flows you select are the ones that your connector supports. On the page of an offer in the catalogue, the plug icon "Supported protocols" tells you if the offer is supported or not. It depends on the protocol type chosen in the configuration of the resource of the offer: see [Data resources](../application/registering-resources/data-resources.md).
 
 ## Proxy
 

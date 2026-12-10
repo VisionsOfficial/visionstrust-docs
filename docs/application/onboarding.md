@@ -21,7 +21,6 @@ The first step is registering your email in order for us to send you a verificat
 
 ![Signup Step 1](../images/signup_01.png)
 
-
 ### Step 2: Code verification
 Check your inbox! We will have sent you a verification code at the email you provided in step 1 for you to copy and paste or manually enter in this second step. This will validate your email and set you up for the rest of the registration.
 

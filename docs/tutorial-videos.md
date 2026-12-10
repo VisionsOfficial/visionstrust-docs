@@ -2,7 +2,7 @@
 
 This page centralizes the different videos you can find throughout the different sections of this documentation in one place for easy access.
 
-### Onboarding
+## Onboarding
 <iframe src="https://drive.google.com/file/d/1LMmlgYFAexFWd9xWK7JvlQddOmCeSIwj/preview" width="640" height="380" allow="autoplay"></iframe>
 
 <!-- TODO: to redo after the new videos are recorded (the interface has changed)

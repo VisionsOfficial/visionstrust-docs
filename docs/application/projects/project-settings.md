@@ -1,8 +1,8 @@
-# Manage a project
+# Project page
 
 After successfully creating a project, it can be managed and configured in more detail than just the initial required elements. To open it, go to "My projects" and click your project.
 
-<p><img src="../../images/project_settings.png" alt="Project Settings" width="85%"></p>
+<p><img src="../../images/project_settings.png" alt="The project page" width="85%"></p>
 
 At the top of the project page, you find the status of the project (Draft or Published) and its completion percentage. The buttons next to it let you:
 
@@ -21,8 +21,9 @@ The **Overview** of the project gives a recap of every setting and shows what is
 The other settings are optional and can be completed at any time:
 
 - Defining Tech requirements: Tech components that your project will use for regulating data exchanges in the project. Some are mandatory and will be set for you by default.
-- Contributions: Contributions that you can add to the project, as in data or services that you would like to the contribute to the project for them to be used by the other participants in the project. See [Contributions](./contributions.md).
+- Contributions: the offers you add to the project yourself, so that they can be used by the other participants. See [Contributions](./contributions.md).
 - Resources you need: the categories of data and services your project looks for, which puts your project in the right filters of the catalogue, improves the recommendations in "Matching offers", and makes your project recommended to the participants whose offers match what you look for.
+- Personal data: the pairing of the data offers that process personal data with service offers. This page appears only when the project contains such an offer. See [Personal data](./personal-data.md).
 
 !!! info "Projects created before November 26, 2026"
     Governance and Additional clauses did not exist when these projects were created. Their values have been filled in with the dataspace default values, and you can modify them at any time. You received a notification and an email about this change.
@@ -35,7 +36,7 @@ A draft project:
 
 - Is not available to the catalogue
 - Is not recommended to other participants
-<!-- - Cannot invite offers or participants to join it à vérifier -->
+- Cannot invite offers or participants to join it
 
 A published project:
 
@@ -51,13 +52,11 @@ You can invite offers before the contract is signed. If you unpublish a project 
 
 ## Project Contract
 
-Upon creating a project, whether it is in a draft or published state, a contract for the project is generated in an unsigned state. The Contract page displays the terms of the project, its participants and their contributions.
-
-To invite participants and ensure data exchanges are authorized, all participants, including you as the orchestrator, should validate this contract with the **Validate** button on this page. The contract can only be signed once the project is published. See [Contracts](../my-contracts/signing-a-contract.md).
+A contract is generated for every project. All the participants, including you as the orchestrator, must validate it before data can be exchanged. See [Project contract](./project-contract.md).
 
 ## Participants
 
-The "Participants" page lists every participant of the project, with its roles and its contributions. Your own card is marked "You": its "Your contributions" block lists your offers, each with a **Modify** button (see [Contributions](./contributions.md)). The card of another participant lists its offers, with the number of service chains that use each one. Click the **Read more** button to open the page of the organisation in the catalogue, or **Propose exit** to propose the exit of one of its offers (see [Exit requests](./exit-requests.md)). When offers have left the project, the page tells you how many. The **Resend notification to sign** button sends the participant a new notification to sign the contract. It is displayed only while the participant has at least one offer in the project and has not signed yet.
+The "Participants" page lists the participants of the project. From it, you remind participants to sign the contract and you propose the exit of their offers. See [Participants](./participants.md).
 
 ## Matching offers
 
